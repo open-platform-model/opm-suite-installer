@@ -50,7 +50,8 @@ These are hard constraints. They keep the experiment cheap to throw away.
   nothing was applied.
 - **A change that adds or alters installer behavior goes through OpenSpec.** A change that only
   records a finding, or fixes a typo, does not.
-- Rules file: `RULES.md`
+- A request in words to build, apply or implement an OpenSpec change, or to work through its tasks, loads `idea-to-code:build` and never `openspec-apply-change`.
+- A verify run on an OpenSpec change also applies `openspec/verify.md`, because the generated verify skill does not name that file.
 
 ## Layout
 
